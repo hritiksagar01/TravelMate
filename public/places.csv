@@ -1,0 +1,151 @@
+id,name,city,ticket_price,type,duration_hours,description
+1,Taj Mahal,Agra,50,historical,3,Iconic marble mausoleum and UNESCO World Heritage Site
+2,Agra Fort,Agra,50,historical,2,Massive red sandstone fort with Mughal architecture
+3,Fatehpur Sikri,Agra,50,historical,2,Abandoned Mughal city with stunning architecture
+4,Mehtab Bagh,Agra,30,relax,1,Garden with panoramic views of Taj Mahal across the river
+5,Hawa Mahal,Jaipur,200,historical,1,Iconic pink sandstone palace with 953 windows
+6,Amber Fort,Jaipur,200,historical,3,Hilltop fort with ornate Hindu-Rajput architecture
+7,City Palace Jaipur,Jaipur,500,historical,2,Royal palace complex with museums and courtyards
+8,Jantar Mantar,Jaipur,200,historical,1,UNESCO-listed astronomical observation site
+9,Nahargarh Fort,Jaipur,200,adventure,2,Hilltop fort with panoramic views of Jaipur city
+10,Jal Mahal,Jaipur,0,relax,1,Beautiful water palace in Man Sagar Lake
+11,Gateway of India,Mumbai,0,historical,1,Iconic arch monument overlooking the Arabian Sea
+12,Elephanta Caves,Mumbai,40,historical,3,Ancient rock-cut cave temples on an island
+13,Marine Drive,Mumbai,0,relax,1,Scenic promenade along the Arabian Sea coast
+14,Juhu Beach,Mumbai,0,beach,2,Popular beach with street food and sunset views
+15,Sanjay Gandhi National Park,Mumbai,53,adventure,4,Protected forest with Kanheri Caves and wildlife
+16,India Gate,Delhi,0,historical,1,War memorial and iconic landmark of New Delhi
+17,Red Fort,Delhi,35,historical,2,Massive Mughal-era fortress and UNESCO site
+18,Qutub Minar,Delhi,35,historical,2,Tallest brick minaret in the world
+19,Lotus Temple,Delhi,0,relax,1,Stunning Bahai temple shaped like a lotus flower
+20,Humayuns Tomb,Delhi,35,historical,2,Mughal architecture masterpiece and UNESCO site
+21,Akshardham Temple,Delhi,0,relax,2,Massive Hindu temple complex with exhibitions
+22,Dudhsagar Falls,Goa,400,adventure,4,Stunning four-tiered waterfall on Goa-Karnataka border
+23,Fort Aguada,Goa,0,historical,2,17th-century Portuguese fort with lighthouse
+24,Basilica of Bom Jesus,Goa,0,historical,1,UNESCO World Heritage church from 1605
+25,Anjuna Flea Market,Goa,0,urban,3,Famous weekly market with souvenirs and food
+26,Calangute Beach,Goa,0,beach,3,Queen of beaches with water sports activities
+27,Baga Beach Water Sports,Goa,1500,adventure,2,Parasailing jet skiing and banana boat rides
+28,Chapora Fort,Goa,0,adventure,1,Hilltop fort famous from Dil Chahta Hai
+29,Mysore Palace,Mysuru,70,historical,2,Grand royal palace with Indo-Saracenic architecture
+30,Chamundi Temple,Mysuru,0,relax,2,Ancient hilltop temple with panoramic city views
+31,Brindavan Gardens,Mysuru,30,relax,2,Terraced gardens with musical fountain show
+32,Mysore Zoo,Mysuru,100,adventure,3,One of the oldest and best zoos in India
+33,Dal Lake Shikara Ride,Srinagar,500,relax,2,Iconic boat ride on the beautiful Dal Lake
+34,Mughal Gardens,Srinagar,30,relax,2,Beautiful terraced gardens from Mughal era
+35,Gulmarg Gondola,Srinagar,1400,adventure,4,Worlds second highest cable car with snow views
+36,Shankaracharya Temple,Srinagar,0,historical,2,Ancient hilltop temple with Kashmir Valley views
+37,Pahalgam Valley,Srinagar,0,mountain,5,Scenic valley with trekking and river rafting
+38,Meenakshi Temple,Madurai,50,historical,2,Ancient Hindu temple with towering gopurams
+39,Victoria Memorial,Kolkata,30,historical,2,Grand marble building with museum and gardens
+40,Indian Museum,Kolkata,75,historical,3,Oldest and largest museum in India
+41,Howrah Bridge,Kolkata,0,historical,1,Iconic cantilever bridge over Hooghly River
+42,Science City Kolkata,Kolkata,75,urban,3,Interactive science museum with space theatre
+43,Charminar,Hyderabad,25,historical,1,Iconic monument and mosque from 1591
+44,Golconda Fort,Hyderabad,25,historical,3,Massive medieval fortress with acoustic wonders
+45,Ramoji Film City,Hyderabad,1500,adventure,6,Worlds largest integrated film studio complex
+46,Salar Jung Museum,Hyderabad,20,historical,3,One of the largest one-man museums in the world
+47,Birla Mandir Hyderabad,Hyderabad,0,relax,1,White marble temple on a hilltop
+48,Lalbagh Botanical Garden,Bengaluru,25,relax,2,Historic garden with rare plants and glass house
+49,Bangalore Palace,Bengaluru,230,historical,2,Tudor-style palace inspired by Windsor Castle
+50,ISKCON Temple Bangalore,Bengaluru,0,relax,1,Beautiful modern temple complex
+51,Nandi Hills,Bengaluru,20,adventure,3,Hilltop fortress with sunrise views and paragliding
+52,Cubbon Park,Bengaluru,0,relax,2,Green lung of Bangalore with walking trails
+53,Marina Beach,Chennai,0,beach,2,Second longest urban beach in the world
+54,Mahabalipuram Temples,Chennai,40,historical,3,UNESCO shore temples and rock-cut monuments
+55,Fort St George,Chennai,5,historical,2,First English fortress in India built in 1644
+56,Government Museum Chennai,Chennai,15,historical,2,Second oldest museum in India
+57,Kapaleeshwarar Temple,Chennai,0,relax,1,Ancient Dravidian temple dedicated to Shiva
+58,Amer Palace,Jaipur,100,historical,3,Stunning hilltop palace with mirror work
+59,Lake Pichola Boat Ride,Udaipur,400,relax,1,Scenic boat ride past palaces on Lake Pichola
+60,City Palace Udaipur,Udaipur,300,historical,2,Massive palace complex overlooking Lake Pichola
+61,Sajjangarh Palace,Udaipur,80,historical,2,Monsoon palace with panoramic views
+62,Fateh Sagar Lake,Udaipur,100,relax,2,Beautiful lake with boating and island park
+63,Manali Solang Valley,Manali,500,adventure,4,Adventure sports hub with skiing and paragliding
+64,Hadimba Temple,Manali,0,historical,1,Ancient cave temple in cedar forest
+65,Rohtang Pass,Manali,550,adventure,6,High mountain pass with snow activities
+66,Jogini Waterfall Trek,Manali,0,adventure,3,Scenic trek to a beautiful hidden waterfall
+67,Mall Road Manali,Manali,0,urban,2,Popular shopping street with cafes and stores
+68,Shimla Ridge,Shimla,0,relax,1,Open space in heart of Shimla with mountain views
+69,Jakhu Temple,Shimla,0,relax,2,Hilltop temple with giant Hanuman statue
+70,Kufri Fun World,Shimla,750,adventure,3,Adventure park with skiing and horse riding
+71,Mall Road Shimla,Shimla,0,urban,2,Heritage walking street with colonial buildings
+72,Christ Church Shimla,Shimla,0,historical,1,Second oldest church in North India
+73,Varanasi Ganga Aarti,Varanasi,0,relax,2,Mesmerizing evening prayer ceremony on Ganges ghats
+74,Sarnath,Varanasi,25,historical,3,Buddhist pilgrimage site where Buddha gave first sermon
+75,Kashi Vishwanath Temple,Varanasi,0,relax,1,One of the most sacred Hindu temples
+76,Ramnagar Fort,Varanasi,25,historical,2,18th century fort with museum on Ganges bank
+77,Boat Ride on Ganges,Varanasi,250,relax,2,Morning boat ride to see sunrise and ghats
+78,Backwater Houseboat,Kochi,5000,relax,12,Overnight cruise through Kerala backwaters
+79,Fort Kochi,Kochi,0,historical,3,Historic area with Chinese fishing nets and churches
+80,Cherai Beach,Kochi,0,beach,3,Serene beach with dolphin sighting opportunities
+81,Mattancherry Palace,Kochi,5,historical,2,Dutch palace with Kerala murals and royal artifacts
+82,Munnar Tea Gardens,Kochi,100,mountain,4,Scenic tea plantations in the Western Ghats
+83,Sanchi Stupa,Bhopal,30,historical,2,UNESCO Buddhist monument from 3rd century BC
+84,Upper Lake Bhopal,Bhopal,200,relax,2,Scenic boat ride on Asias oldest man-made lake
+85,Tribal Museum Bhopal,Bhopal,30,historical,2,Unique museum showcasing tribal art and culture
+86,Konark Sun Temple,Bhubaneswar,40,historical,2,UNESCO 13th century temple shaped like a chariot
+87,Lingaraja Temple,Bhubaneswar,0,relax,1,11th century temple and finest example of Kalinga architecture
+88,Chilika Lake Boat Ride,Bhubaneswar,500,adventure,4,Boat safari on Asias largest brackish water lagoon
+89,Jim Corbett Safari,Ramnagar,3500,adventure,4,Tiger safari in Indias oldest national park
+90,Garjiya Devi Temple,Ramnagar,0,relax,1,Hilltop temple on a large rock over Kosi River
+91,Rishikesh River Rafting,Rishikesh,1500,adventure,3,White water rafting on the Ganges
+92,Laxman Jhula,Rishikesh,0,relax,1,Iconic hanging bridge over the Ganges
+93,Beatles Ashram,Rishikesh,150,historical,2,Abandoned ashram where the Beatles stayed in 1968
+94,Triveni Ghat Aarti,Rishikesh,0,relax,1,Evening prayer ceremony at confluence of rivers
+95,Har Ki Pauri Ghat,Haridwar,0,relax,2,Sacred bathing ghat with evening Ganga Aarti
+96,Mansa Devi Temple,Haridwar,280,relax,2,Hilltop temple accessible by cable car
+97,Rajaji National Park,Haridwar,600,adventure,4,Wildlife sanctuary with elephants and tigers
+98,Ranthambhore Tiger Safari,Ranthambhore,1600,adventure,4,Famous tiger reserve with Ranthambhore Fort
+99,Ranthambhore Fort,Ranthambhore,80,historical,2,10th century hilltop fort inside the national park
+100,Ajanta Caves,Aurangabad,40,historical,3,UNESCO rock-cut Buddhist caves with paintings
+101,Ellora Caves,Aurangabad,40,historical,3,UNESCO World Heritage cave temples carved from rock
+102,Daulatabad Fort,Aurangabad,25,historical,2,Formidable hilltop fortress with unique defenses
+103,Sundarbans Boat Safari,Kolkata,1500,adventure,6,Tiger safari in the worlds largest mangrove forest
+104,Eden Gardens Tour,Kolkata,100,urban,2,Iconic cricket ground with museum tour
+105,Maidan Kolkata,Kolkata,0,relax,2,Largest urban park in Kolkata for walks
+106,Hampi Ruins,Hampi,40,historical,5,UNESCO site with ruins of Vijayanagara Empire
+107,Vithala Temple Hampi,Hampi,500,historical,3,Famous for its stone chariot and musical pillars
+108,Darjeeling Toy Train,Darjeeling,1500,adventure,7,UNESCO heritage railway through Himalayan scenery
+109,Tiger Hill Sunrise,Darjeeling,30,mountain,3,Sunrise viewpoint for Kanchenjunga panorama
+110,Tea Garden Tour,Darjeeling,200,relax,2,Walk through scenic tea estates with tasting
+111,Coorg Abbey Falls,Coorg,15,mountain,2,Picturesque waterfall surrounded by coffee plantations
+112,Dubare Elephant Camp,Coorg,250,adventure,3,Elephant bathing and interaction experience
+113,Raja Seat,Coorg,10,relax,1,Scenic viewpoint where kings once watched sunsets
+114,Alleppey Houseboat,Alleppey,6000,relax,12,Luxury houseboat cruise on Kerala backwaters
+115,Alappuzha Beach,Alleppey,0,beach,2,Serene beach with historic pier and lighthouse
+116,Ooty Botanical Gardens,Ooty,30,relax,2,Beautiful garden with rare plant species
+117,Ooty Lake Boating,Ooty,100,relax,2,Pedal and row boating on scenic artificial lake
+118,Nilgiri Mountain Railway,Ooty,250,adventure,5,UNESCO heritage steam train through Nilgiri Hills
+119,Doddabetta Peak,Ooty,20,mountain,2,Highest point in Nilgiris with telescope house
+120,Andaman Cellular Jail,Port Blair,30,historical,2,Colonial-era prison with light and sound show
+121,Radhanagar Beach,Havelock,0,beach,3,Award-winning white sand beach in Andamans
+122,Scuba Diving Havelock,Havelock,3500,adventure,3,Underwater diving with colorful coral reefs
+123,Ross Island,Port Blair,50,historical,3,Ruins of British administrative headquarters
+124,Baratang Limestone Caves,Port Blair,200,adventure,6,Boat ride through mangroves to limestone formations
+125,Pangong Lake,Leh,0,mountain,5,Stunning blue lake at 14000 feet altitude
+126,Magnetic Hill,Leh,0,adventure,1,Optical illusion hill where vehicles appear to roll uphill
+127,Shanti Stupa,Leh,0,relax,1,White domed Buddhist stupa with Leh Valley views
+128,Khardung La Pass,Leh,0,adventure,4,One of the worlds highest motorable passes
+129,Nubra Valley Camel Ride,Leh,500,adventure,1,Double-humped camel ride in cold desert
+130,Kaziranga Elephant Safari,Kaziranga,1100,adventure,3,Safari to spot one-horned rhinoceros
+131,Kaziranga Jeep Safari,Kaziranga,3000,adventure,3,Jeep safari through the national park
+132,Majuli Island,Jorhat,20,relax,5,Worlds largest river island with Vaishnavite monasteries
+133,Tawang Monastery,Tawang,50,relax,2,Largest monastery in India at 10000 feet
+134,Ziro Valley,Ziro,0,mountain,4,UNESCO site with Apatani tribal culture and rice fields
+135,Cherrapunji Living Root Bridges,Cherrapunji,0,adventure,4,Natural bridges grown from tree roots over centuries
+136,Nohkalikai Falls,Cherrapunji,20,mountain,2,Tallest plunge waterfall in India
+137,Mawlynnong Village,Cherrapunji,50,relax,3,Asias cleanest village with living root bridge
+138,Palolem Beach,Goa,0,beach,3,Crescent shaped beach ideal for swimming and kayaking
+139,Grand Island Snorkeling,Goa,2000,adventure,5,Boat trip with snorkeling and dolphin spotting
+140,Spice Plantation Tour,Goa,400,relax,2,Guided tour of organic spice farm with lunch
+141,Mehrangarh Fort,Jodhpur,200,historical,3,Massive fort with museums and panoramic city views
+142,Umaid Bhawan Palace Museum,Jodhpur,100,historical,2,Art Deco palace with royal collection museum
+143,Zip Line at Mehrangarh,Jodhpur,1600,adventure,2,Six zip lines flying over walls of Mehrangarh Fort
+144,Jaisalmer Fort,Jaisalmer,100,historical,2,Living fort with shops temples and hotels inside
+145,Sam Sand Dunes Safari,Jaisalmer,1500,adventure,3,Camel safari with cultural show in Thar Desert
+146,Tanot Mata Temple,Jaisalmer,0,historical,3,Temple at India-Pakistan border preserved by BSF
+147,Valley of Flowers Trek,Uttarakhand,600,adventure,6,Trek to UNESCO site with rare Himalayan flowers
+148,Char Dham Helicopter,Uttarakhand,7500,relax,5,Helicopter pilgrimage to sacred Himalayan temples
+149,Kumarakom Backwaters,Kumarakom,3500,relax,6,Premium backwater houseboat cruise in Kerala
+150,Periyar Tiger Reserve,Thekkady,300,adventure,3,Bamboo rafting and nature walk in tiger reserve
